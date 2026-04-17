@@ -1,0 +1,5 @@
+pipeline,coverage_at_k,avg_latency
+tRAG,45.0,11.0
+monoRAG,32.8,9.49
+MultiRAG,26.6,10.18
+CrossRAG,26.0,36.34

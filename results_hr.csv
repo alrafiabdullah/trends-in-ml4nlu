@@ -1,0 +1,5 @@
+pipeline,bucket,coverage,latency
+CrossRAG,HR,26.0,36.34
+MultiRAG,HR,26.6,10.18
+monoRAG,HR,32.8,9.49
+tRAG,HR,45.0,11.0
